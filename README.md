@@ -1,1 +1,1 @@
-ot obsolete.
+not obsolete.
